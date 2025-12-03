@@ -10,6 +10,6 @@ public class BuggyCounter {
      * This one-line defect is left in place for use by repair experiments.
      */
     public int increment(int value) {
-        return value; // BUG: should return value + 1
+        return value - 1; // BUG: should return value + 1
     }
 }
